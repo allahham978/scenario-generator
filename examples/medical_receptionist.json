@@ -1,0 +1,32 @@
+{
+  "initialState": "GREETING",
+  "states": [
+    {"name": "GREETING", "description": "Agent greets the caller"},
+    {"name": "IDENTIFY_INTENT", "description": "Agent identifies why the caller is calling"},
+    {"name": "COLLECT_INFO", "description": "Agent collects caller personal information"},
+    {"name": "VERIFY_INSURANCE", "description": "Agent verifies insurance details"},
+    {"name": "SCHEDULING", "description": "Agent books an appointment"},
+    {"name": "CONFIRM", "description": "Agent confirms details and wraps up"},
+    {"name": "ESCALATE", "description": "Agent transfers to a human operator"},
+    {"name": "END_CALL", "description": "Agent ends the call"}
+  ],
+  "transitions": [
+    {"from": "GREETING", "to": "IDENTIFY_INTENT", "trigger": "caller responds to greeting"},
+    {"from": "IDENTIFY_INTENT", "to": "COLLECT_INFO", "trigger": "caller wants to book appointment"},
+    {"from": "IDENTIFY_INTENT", "to": "ESCALATE", "trigger": "caller has a complaint or complex issue"},
+    {"from": "COLLECT_INFO", "to": "VERIFY_INSURANCE", "trigger": "caller provides name and DOB"},
+    {"from": "COLLECT_INFO", "to": "COLLECT_INFO", "trigger": "caller provides incomplete info, agent re-asks"},
+    {"from": "VERIFY_INSURANCE", "to": "SCHEDULING", "trigger": "insurance verified successfully"},
+    {"from": "VERIFY_INSURANCE", "to": "COLLECT_INFO", "trigger": "insurance info incorrect, re-collect"},
+    {"from": "SCHEDULING", "to": "CONFIRM", "trigger": "appointment slot selected"},
+    {"from": "SCHEDULING", "to": "SCHEDULING", "trigger": "requested slot unavailable, offer alternatives"},
+    {"from": "CONFIRM", "to": "END_CALL", "trigger": "caller confirms appointment"},
+    {"from": "CONFIRM", "to": "SCHEDULING", "trigger": "caller wants different time"},
+    {"from": "ESCALATE", "to": "END_CALL", "trigger": "transfer completed"}
+  ],
+  "modelConfig": {
+    "systemPrompt": "You are a friendly and professional medical receptionist for Sunrise Family Clinic. Your job is to help callers book appointments, verify their insurance information, and answer basic questions about the clinic. Always be patient, especially with elderly callers. If a caller has a complaint or a complex medical question, transfer them to a human operator. Collect the caller's full name, date of birth, and insurance provider before scheduling.",
+    "model": "gpt-4o",
+    "temperature": 0.7
+  }
+}

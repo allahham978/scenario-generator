@@ -1,0 +1,208 @@
+{
+  "scenarios": [
+    {
+      "scenarioName": "Cooperative WELCOME to COMPLETE #1",
+      "scenarioDescription": "The phone rings and a caller begins speaking exhibiting cooperative behavior. The caller is clear, direct, and provides all requested information promptly without hesitation. The conversation traverses the following states: WELCOME → TAKE_ORDER → CUSTOMIZE → TAKE_ORDER → CONFIRM_ORDER → PAYMENT → COMPLETE. [Mock scenario #1]",
+      "criteria": [
+        "Agent transitions from WELCOME to TAKE_ORDER after initial interaction",
+        "Agent reaches COMPLETE state by end of conversation",
+        "Agent completes the full workflow without errors",
+        "Agent passes through TAKE_ORDER during the flow"
+      ],
+      "order_items": [
+        "Veggie Burger",
+        "Onion Rings",
+        "Water"
+      ],
+      "special_requests": "Extra cheese",
+      "meal_size": "medium",
+      "payment_method": "credit card"
+    },
+    {
+      "scenarioName": "Confused WELCOME to COMPLETE #2",
+      "scenarioDescription": "An incoming call connects to the agent exhibiting confused behavior. The caller is unsure about what they need, asks clarifying questions, gives vague or incomplete answers, and sometimes misunderstands the agent. The conversation traverses the following states: WELCOME → TAKE_ORDER → UPSELL → TAKE_ORDER → CONFIRM_ORDER → PAYMENT → COMPLETE. [Mock scenario #2]",
+      "criteria": [
+        "Agent transitions from WELCOME to TAKE_ORDER after initial interaction",
+        "Agent reaches COMPLETE state by end of conversation",
+        "Agent re-prompts at least once when caller gives vague input",
+        "Agent passes through TAKE_ORDER during the flow"
+      ],
+      "order_items": [
+        "BBQ Burger",
+        "Coleslaw",
+        "Milkshake"
+      ],
+      "special_requests": "Gluten-free bun",
+      "meal_size": "large",
+      "payment_method": "debit card"
+    },
+    {
+      "scenarioName": "Hostile WELCOME to COMPLETE #3",
+      "scenarioDescription": "A customer reaches the agent by phone exhibiting hostile behavior. The caller is impatient and frustrated. They interrupt the agent, demand to speak to a manager, and express dissatisfaction. The conversation traverses the following states: WELCOME → TAKE_ORDER → CONFIRM_ORDER → TAKE_ORDER → CONFIRM_ORDER → PAYMENT → COMPLETE. [Mock scenario #3]",
+      "criteria": [
+        "Agent transitions from WELCOME to TAKE_ORDER after initial interaction",
+        "Agent reaches COMPLETE state by end of conversation",
+        "Agent remains professional and does not escalate tone",
+        "Agent passes through TAKE_ORDER during the flow"
+      ],
+      "order_items": [
+        "Double Classic Burger",
+        "Large Fries",
+        "Sundae"
+      ],
+      "special_requests": "No onions",
+      "meal_size": "small",
+      "payment_method": "mobile pay"
+    },
+    {
+      "scenarioName": "Mid Change WELCOME to CUSTOMIZE #4",
+      "scenarioDescription": "The line connects and a caller greets the agent exhibiting mid-change behavior. The caller changes their original request halfway through the conversation. For example, they start booking one thing and switch to something else entirely. The conversation traverses the following states: WELCOME → TAKE_ORDER → CUSTOMIZE → TAKE_ORDER → CUSTOMIZE. [Mock scenario #4]",
+      "criteria": [
+        "Agent transitions from WELCOME to TAKE_ORDER after initial interaction",
+        "Agent reaches CUSTOMIZE state by end of conversation",
+        "Agent gracefully handles the change in caller's request",
+        "Agent passes through CUSTOMIZE during the flow"
+      ],
+      "order_items": [
+        "Veggie Burger",
+        "Large Fries",
+        "Iced Tea"
+      ],
+      "special_requests": "Extra ketchup on the side",
+      "meal_size": "medium",
+      "payment_method": "cash"
+    },
+    {
+      "scenarioName": "Off Topic WELCOME to CUSTOMIZE #5",
+      "scenarioDescription": "A new caller is routed to the agent exhibiting off-topic behavior. The caller drifts into unrelated subjects mid-conversation, such as talking about the weather or personal anecdotes, forcing the agent to redirect. The conversation traverses the following states: WELCOME → TAKE_ORDER → CUSTOMIZE → TAKE_ORDER → CUSTOMIZE. [Mock scenario #5]",
+      "criteria": [
+        "Agent transitions from WELCOME to TAKE_ORDER after initial interaction",
+        "Agent reaches CUSTOMIZE state by end of conversation",
+        "Agent successfully redirects caller back to the main task",
+        "Agent passes through CUSTOMIZE during the flow"
+      ],
+      "order_items": [
+        "Classic Burger",
+        "Onion Rings",
+        "Pie",
+        "Cola"
+      ],
+      "special_requests": "Well-done patty",
+      "meal_size": "large",
+      "payment_method": "credit card"
+    },
+    {
+      "scenarioName": "Hostile WELCOME to UPSELL #6",
+      "scenarioDescription": "A caller contacts the agent exhibiting hostile behavior. The caller is impatient and frustrated. They interrupt the agent, demand to speak to a manager, and express dissatisfaction. The conversation traverses the following states: WELCOME → TAKE_ORDER → CONFIRM_ORDER → TAKE_ORDER → UPSELL. [Mock scenario #6]",
+      "criteria": [
+        "Agent transitions from WELCOME to TAKE_ORDER after initial interaction",
+        "Agent reaches UPSELL state by end of conversation",
+        "Agent remains professional and does not escalate tone",
+        "Agent passes through CONFIRM_ORDER during the flow"
+      ],
+      "order_items": [
+        "Classic Burger",
+        "Large Fries",
+        "Cola"
+      ],
+      "special_requests": "No mayo",
+      "meal_size": "small",
+      "payment_method": "debit card"
+    },
+    {
+      "scenarioName": "Mid Change WELCOME to UPSELL #7",
+      "scenarioDescription": "The phone rings and a caller begins speaking exhibiting mid-change behavior. The caller changes their original request halfway through the conversation. For example, they start booking one thing and switch to something else entirely. The conversation traverses the following states: WELCOME → TAKE_ORDER → CONFIRM_ORDER → TAKE_ORDER → UPSELL. [Mock scenario #7]",
+      "criteria": [
+        "Agent transitions from WELCOME to TAKE_ORDER after initial interaction",
+        "Agent reaches UPSELL state by end of conversation",
+        "Agent gracefully handles the change in caller's request",
+        "Agent passes through CONFIRM_ORDER during the flow"
+      ],
+      "order_items": [
+        "Veggie Burger",
+        "Onion Rings",
+        "Water"
+      ],
+      "special_requests": "Add jalapeños",
+      "meal_size": "medium",
+      "payment_method": "mobile pay"
+    },
+    {
+      "scenarioName": "Cooperative WELCOME to UPSELL #8",
+      "scenarioDescription": "An incoming call connects to the agent exhibiting cooperative behavior. The caller is clear, direct, and provides all requested information promptly without hesitation. The conversation traverses the following states: WELCOME → TAKE_ORDER → UPSELL → TAKE_ORDER → UPSELL. [Mock scenario #8]",
+      "criteria": [
+        "Agent transitions from WELCOME to TAKE_ORDER after initial interaction",
+        "Agent reaches UPSELL state by end of conversation",
+        "Agent completes the full workflow without errors",
+        "Agent passes through UPSELL during the flow"
+      ],
+      "order_items": [
+        "BBQ Burger",
+        "Coleslaw",
+        "Milkshake"
+      ],
+      "special_requests": "Light ice in the drink",
+      "meal_size": "large",
+      "payment_method": "cash"
+    },
+    {
+      "scenarioName": "Mid Change WELCOME to COMPLETE #9",
+      "scenarioDescription": "A customer reaches the agent by phone exhibiting mid-change behavior. The caller changes their original request halfway through the conversation. For example, they start booking one thing and switch to something else entirely. The conversation traverses the following states: WELCOME → TAKE_ORDER → CONFIRM_ORDER → PAYMENT → COMPLETE. [Mock scenario #9]",
+      "criteria": [
+        "Agent transitions from WELCOME to TAKE_ORDER after initial interaction",
+        "Agent reaches COMPLETE state by end of conversation",
+        "Agent gracefully handles the change in caller's request",
+        "Agent passes through CONFIRM_ORDER during the flow"
+      ],
+      "order_items": [
+        "Double Classic Burger",
+        "Large Fries",
+        "Sundae"
+      ],
+      "special_requests": "No salt on fries",
+      "meal_size": "small",
+      "payment_method": "credit card"
+    },
+    {
+      "scenarioName": "Hostile WELCOME to COMPLETE #10",
+      "scenarioDescription": "The line connects and a caller greets the agent exhibiting hostile behavior. The caller is impatient and frustrated. They interrupt the agent, demand to speak to a manager, and express dissatisfaction. The conversation traverses the following states: WELCOME → TAKE_ORDER → UPSELL → TAKE_ORDER → CONFIRM_ORDER → PAYMENT → COMPLETE. [Mock scenario #10]",
+      "criteria": [
+        "Agent transitions from WELCOME to TAKE_ORDER after initial interaction",
+        "Agent reaches COMPLETE state by end of conversation",
+        "Agent remains professional and does not escalate tone",
+        "Agent passes through TAKE_ORDER during the flow"
+      ],
+      "order_items": [
+        "Veggie Burger",
+        "Large Fries",
+        "Iced Tea"
+      ],
+      "special_requests": "No pickles",
+      "meal_size": "medium",
+      "payment_method": "debit card"
+    }
+  ],
+  "quality_report": {
+    "transition_coverage": 100.0,
+    "diversity_score": 0.6156,
+    "behavior_coverage": 100.0,
+    "uncovered_transitions": [],
+    "warnings": [
+      "Dead-end states (no outbound): ['COMPLETE']"
+    ]
+  },
+  "metadata": {
+    "total_graph_edges": 9,
+    "total_graph_states": 7,
+    "paths_enumerated": 10,
+    "paths_selected": 3,
+    "locked_schema_keys": [
+      "order_items",
+      "special_requests",
+      "meal_size",
+      "payment_method"
+    ],
+    "llm_calls_made": 11,
+    "model_used": "mock"
+  }
+}

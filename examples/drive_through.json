@@ -1,0 +1,28 @@
+{
+  "initialState": "WELCOME",
+  "states": [
+    {"name": "WELCOME", "description": "Agent greets the customer at the drive-through"},
+    {"name": "TAKE_ORDER", "description": "Agent takes the food order"},
+    {"name": "CUSTOMIZE", "description": "Agent handles customizations and modifications"},
+    {"name": "UPSELL", "description": "Agent suggests additional items or combos"},
+    {"name": "CONFIRM_ORDER", "description": "Agent reads back the full order"},
+    {"name": "PAYMENT", "description": "Agent processes payment"},
+    {"name": "COMPLETE", "description": "Agent directs customer to pickup window"}
+  ],
+  "transitions": [
+    {"from": "WELCOME", "to": "TAKE_ORDER", "trigger": "customer starts ordering"},
+    {"from": "TAKE_ORDER", "to": "CUSTOMIZE", "trigger": "customer requests modification"},
+    {"from": "TAKE_ORDER", "to": "UPSELL", "trigger": "order item recognized, suggest combo"},
+    {"from": "TAKE_ORDER", "to": "CONFIRM_ORDER", "trigger": "customer says done ordering"},
+    {"from": "CUSTOMIZE", "to": "TAKE_ORDER", "trigger": "customization applied, continue order"},
+    {"from": "UPSELL", "to": "TAKE_ORDER", "trigger": "customer declines or accepts upsell"},
+    {"from": "CONFIRM_ORDER", "to": "TAKE_ORDER", "trigger": "customer wants to add/change items"},
+    {"from": "CONFIRM_ORDER", "to": "PAYMENT", "trigger": "customer confirms order is correct"},
+    {"from": "PAYMENT", "to": "COMPLETE", "trigger": "payment processed"}
+  ],
+  "modelConfig": {
+    "systemPrompt": "You are a fast-food drive-through attendant at Burger Barn. Be friendly, efficient, and always suggest upgrading to a combo meal. The menu includes burgers (Classic, BBQ, Veggie), sides (fries, onion rings, coleslaw), drinks (soda, milkshake, water), and desserts (pie, sundae). Handle special requests like 'no pickles' or 'extra cheese' gracefully.",
+    "model": "gpt-4o",
+    "temperature": 0.7
+  }
+}

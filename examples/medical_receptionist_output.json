@@ -1,0 +1,178 @@
+{
+  "scenarios": [
+    {
+      "scenarioName": "Cooperative GREETING to END_CALL #1",
+      "scenarioDescription": "The phone rings and a caller begins speaking exhibiting cooperative behavior. The caller is clear, direct, and provides all requested information promptly without hesitation. The conversation traverses the following states: GREETING → IDENTIFY_INTENT → COLLECT_INFO → VERIFY_INSURANCE → COLLECT_INFO → VERIFY_INSURANCE → SCHEDULING → CONFIRM → SCHEDULING → CONFIRM → END_CALL. [Mock scenario #1]",
+      "criteria": [
+        "Agent transitions from GREETING to IDENTIFY_INTENT after initial interaction",
+        "Agent reaches END_CALL state by end of conversation",
+        "Agent completes the full workflow without errors",
+        "Agent passes through VERIFY_INSURANCE during the flow"
+      ],
+      "date_of_birth": "1990-07-22",
+      "insurance_provider": "BlueCross BlueShield",
+      "reason_for_visit": "Persistent headaches",
+      "preferred_date": "2025-03-04",
+      "full_name": "James Wilson"
+    },
+    {
+      "scenarioName": "Confused GREETING to END_CALL #2",
+      "scenarioDescription": "An incoming call connects to the agent exhibiting confused behavior. The caller is unsure about what they need, asks clarifying questions, gives vague or incomplete answers, and sometimes misunderstands the agent. The conversation traverses the following states: GREETING → IDENTIFY_INTENT → COLLECT_INFO → COLLECT_INFO → VERIFY_INSURANCE → SCHEDULING → SCHEDULING → CONFIRM → END_CALL. [Mock scenario #2]",
+      "criteria": [
+        "Agent transitions from GREETING to IDENTIFY_INTENT after initial interaction",
+        "Agent reaches END_CALL state by end of conversation",
+        "Agent re-prompts at least once when caller gives vague input",
+        "Agent passes through VERIFY_INSURANCE during the flow"
+      ],
+      "date_of_birth": "11/28/1965",
+      "insurance_provider": "Aetna",
+      "reason_for_visit": "Follow-up on blood work",
+      "preferred_date": "2025-03-07",
+      "full_name": "Aisha Patel"
+    },
+    {
+      "scenarioName": "Hostile GREETING to END_CALL #3",
+      "scenarioDescription": "A customer reaches the agent by phone exhibiting hostile behavior. The caller is impatient and frustrated. They interrupt the agent, demand to speak to a manager, and express dissatisfaction. The conversation traverses the following states: GREETING → IDENTIFY_INTENT → ESCALATE → END_CALL. [Mock scenario #3]",
+      "criteria": [
+        "Agent transitions from GREETING to IDENTIFY_INTENT after initial interaction",
+        "Agent reaches END_CALL state by end of conversation",
+        "Agent remains professional and does not escalate tone",
+        "Agent passes through ESCALATE during the flow"
+      ],
+      "date_of_birth": "2001-03-04",
+      "insurance_provider": "UnitedHealthcare",
+      "reason_for_visit": "Flu symptoms",
+      "preferred_date": "2025-03-10",
+      "full_name": "Kenji Tanaka"
+    },
+    {
+      "scenarioName": "Mid Change GREETING to END_CALL #4",
+      "scenarioDescription": "The line connects and a caller greets the agent exhibiting mid-change behavior. The caller changes their original request halfway through the conversation. For example, they start booking one thing and switch to something else entirely. The conversation traverses the following states: GREETING → IDENTIFY_INTENT → COLLECT_INFO → VERIFY_INSURANCE → SCHEDULING → CONFIRM → END_CALL. [Mock scenario #4]",
+      "criteria": [
+        "Agent transitions from GREETING to IDENTIFY_INTENT after initial interaction",
+        "Agent reaches END_CALL state by end of conversation",
+        "Agent gracefully handles the change in caller's request",
+        "Agent passes through VERIFY_INSURANCE during the flow"
+      ],
+      "date_of_birth": "06/30/1988",
+      "insurance_provider": "Cigna",
+      "reason_for_visit": "Back pain consultation",
+      "preferred_date": "2025-03-13",
+      "full_name": "Olga Petrov"
+    },
+    {
+      "scenarioName": "Off Topic GREETING to END_CALL #5",
+      "scenarioDescription": "A new caller is routed to the agent exhibiting off-topic behavior. The caller drifts into unrelated subjects mid-conversation, such as talking about the weather or personal anecdotes, forcing the agent to redirect. The conversation traverses the following states: GREETING → IDENTIFY_INTENT → COLLECT_INFO → VERIFY_INSURANCE → SCHEDULING → CONFIRM → END_CALL. [Mock scenario #5]",
+      "criteria": [
+        "Agent transitions from GREETING to IDENTIFY_INTENT after initial interaction",
+        "Agent reaches END_CALL state by end of conversation",
+        "Agent successfully redirects caller back to the main task",
+        "Agent passes through VERIFY_INSURANCE during the flow"
+      ],
+      "date_of_birth": "1955-12-10",
+      "insurance_provider": "Kaiser Permanente",
+      "reason_for_visit": "Prescription renewal",
+      "preferred_date": "2025-03-16",
+      "full_name": "Carlos Mendez"
+    },
+    {
+      "scenarioName": "Off Topic GREETING to END_CALL #6",
+      "scenarioDescription": "A caller contacts the agent exhibiting off-topic behavior. The caller drifts into unrelated subjects mid-conversation, such as talking about the weather or personal anecdotes, forcing the agent to redirect. The conversation traverses the following states: GREETING → IDENTIFY_INTENT → COLLECT_INFO → COLLECT_INFO → VERIFY_INSURANCE → SCHEDULING → CONFIRM → END_CALL. [Mock scenario #6]",
+      "criteria": [
+        "Agent transitions from GREETING to IDENTIFY_INTENT after initial interaction",
+        "Agent reaches END_CALL state by end of conversation",
+        "Agent successfully redirects caller back to the main task",
+        "Agent passes through VERIFY_INSURANCE during the flow"
+      ],
+      "date_of_birth": "09/17/1978",
+      "insurance_provider": "Humana",
+      "reason_for_visit": "Skin rash evaluation",
+      "preferred_date": "2025-03-19",
+      "full_name": "Fatima Al-Rashid"
+    },
+    {
+      "scenarioName": "Hostile GREETING to END_CALL #7",
+      "scenarioDescription": "The phone rings and a caller begins speaking exhibiting hostile behavior. The caller is impatient and frustrated. They interrupt the agent, demand to speak to a manager, and express dissatisfaction. The conversation traverses the following states: GREETING → IDENTIFY_INTENT → COLLECT_INFO → VERIFY_INSURANCE → COLLECT_INFO → VERIFY_INSURANCE → SCHEDULING → SCHEDULING → CONFIRM → END_CALL. [Mock scenario #7]",
+      "criteria": [
+        "Agent transitions from GREETING to IDENTIFY_INTENT after initial interaction",
+        "Agent reaches END_CALL state by end of conversation",
+        "Agent remains professional and does not escalate tone",
+        "Agent passes through VERIFY_INSURANCE during the flow"
+      ],
+      "date_of_birth": "2000-01-01",
+      "insurance_provider": "Anthem",
+      "reason_for_visit": "Allergy testing",
+      "preferred_date": "2025-03-22",
+      "full_name": "David Kim"
+    },
+    {
+      "scenarioName": "Off Topic GREETING to END_CALL #8",
+      "scenarioDescription": "An incoming call connects to the agent exhibiting off-topic behavior. The caller drifts into unrelated subjects mid-conversation, such as talking about the weather or personal anecdotes, forcing the agent to redirect. The conversation traverses the following states: GREETING → IDENTIFY_INTENT → COLLECT_INFO → VERIFY_INSURANCE → SCHEDULING → CONFIRM → SCHEDULING → CONFIRM → END_CALL. [Mock scenario #8]",
+      "criteria": [
+        "Agent transitions from GREETING to IDENTIFY_INTENT after initial interaction",
+        "Agent reaches END_CALL state by end of conversation",
+        "Agent successfully redirects caller back to the main task",
+        "Agent passes through SCHEDULING during the flow"
+      ],
+      "date_of_birth": "04/22/1935",
+      "insurance_provider": "Medicare",
+      "reason_for_visit": "Annual checkup",
+      "preferred_date": "2025-03-25",
+      "full_name": "Sarah O'Brien"
+    },
+    {
+      "scenarioName": "Mid Change GREETING to END_CALL #9",
+      "scenarioDescription": "A customer reaches the agent by phone exhibiting mid-change behavior. The caller changes their original request halfway through the conversation. For example, they start booking one thing and switch to something else entirely. The conversation traverses the following states: GREETING → IDENTIFY_INTENT → COLLECT_INFO → VERIFY_INSURANCE → COLLECT_INFO → VERIFY_INSURANCE → SCHEDULING → CONFIRM → SCHEDULING → CONFIRM → END_CALL. [Mock scenario #9]",
+      "criteria": [
+        "Agent transitions from GREETING to IDENTIFY_INTENT after initial interaction",
+        "Agent reaches END_CALL state by end of conversation",
+        "Agent gracefully handles the change in caller's request",
+        "Agent passes through VERIFY_INSURANCE during the flow"
+      ],
+      "date_of_birth": "1998-08-14",
+      "insurance_provider": "BlueCross BlueShield",
+      "reason_for_visit": "Persistent headaches",
+      "preferred_date": "2025-03-28",
+      "full_name": "Wei Zhang"
+    },
+    {
+      "scenarioName": "Off Topic GREETING to END_CALL #10",
+      "scenarioDescription": "The line connects and a caller greets the agent exhibiting off-topic behavior. The caller drifts into unrelated subjects mid-conversation, such as talking about the weather or personal anecdotes, forcing the agent to redirect. The conversation traverses the following states: GREETING → IDENTIFY_INTENT → COLLECT_INFO → VERIFY_INSURANCE → SCHEDULING → SCHEDULING → CONFIRM → END_CALL. [Mock scenario #10]",
+      "criteria": [
+        "Agent transitions from GREETING to IDENTIFY_INTENT after initial interaction",
+        "Agent reaches END_CALL state by end of conversation",
+        "Agent successfully redirects caller back to the main task",
+        "Agent passes through SCHEDULING during the flow"
+      ],
+      "date_of_birth": "07/03/1972",
+      "insurance_provider": "Aetna",
+      "reason_for_visit": "Follow-up on blood work",
+      "preferred_date": "2025-03-03",
+      "full_name": "Amara Okafor"
+    }
+  ],
+  "quality_report": {
+    "transition_coverage": 100.0,
+    "diversity_score": 0.517,
+    "behavior_coverage": 100.0,
+    "uncovered_transitions": [],
+    "warnings": [
+      "Dead-end states (no outbound): ['END_CALL']"
+    ]
+  },
+  "metadata": {
+    "total_graph_edges": 12,
+    "total_graph_states": 8,
+    "paths_enumerated": 10,
+    "paths_selected": 3,
+    "locked_schema_keys": [
+      "date_of_birth",
+      "insurance_provider",
+      "reason_for_visit",
+      "preferred_date",
+      "full_name"
+    ],
+    "llm_calls_made": 11,
+    "model_used": "mock"
+  }
+}
